@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+  /* border: 1px solid red; */
+    max-width: 80%;
+    margin: auto;
+}
+.nav{
+    align-items: center;
+    text-align: center;
+     padding: 10px; 
+    background-color: rgb(107, 104, 104);
+
+}
+.nav h4{
+    color: aqua;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-color: aqua;
+    padding: 10px;
+    padding-left: 8em;
+}
+ ul li{
+    list-style: none;
+    display: inline;
+    max-width: 5px;
+    padding: 2em;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+}
+
+ ul li:hover{
+    color: red;
+    cursor: pointer;
+}
+ul .logo{
+    color: red;
+    font-family: cursive;
+    font-size: large;
+}
+img{
+    width: 2em;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    display: block;
+
+}
+.curousol {
+    width: 100%;
+    height: 300px;
+   /* border: 1px solid red;*/
+     background-image: url(logo3.png);
+     background-repeat: repeat ;
+     }
+     .curousol .text{
+        max-width: 50%;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+     }
+     .curousol .text h2{
+        align-items: center;
+        text-align: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        color: rebeccapurple;
+     }
+     .curousol .text button{
+        padding: 10px 50px;
+        margin: auto;
+        background-color: aqua;
+     }
+      .curousol .text button:hover{
+        background-color: red;
+      }
+
+.about{
+    max-width: 100%;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.about h4{
+align-items: center;
+text-align: center;
+font-size: 3em;
+padding-left: 35px;
+padding-right: 35px;
+}
+.about .parent{
+    display: flex;
+}
+.about .parent .box{
+    width: 35%;
+    align-items: center;
+    text-align: center;
+    /* border: 1px solid black; */
+    margin-left: 4px;
+    margin-right: 2px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.about .parent .box img{
+    width: 100px;
+}
+.about .parent .box h4{
+    font-family: cursive;
+    font-weight: 100;
+    font-style: italic;
+    font-size: medium;
+}
+.about .parent .box button{
+    padding: 5px 15px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    background-color: aqua;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.story{
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+.story .image img{
+    width: 650px;
+    height: 500px;
+}
+.story .data{
+    max-width: 400px;
+    margin: auto;
+}
+.story .data button{
+    background-color: aqua;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.story .data input{
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+footer .footer{
+    min-height: 300px;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    background-color: blueviolet;
+}
+footer .footer h2{
+    /*color: azure;*/
+    padding: 50px;
+
+}
+footer .footer ul{
+    margin-top: 50px;
+}
+footer .footer ul li{
+    padding: 5px;
+}
+footer .footer ul li:hover{
+    color:  greenyellow;
+}
+footer .footer p{
+    margin-top: 50px;
+}
